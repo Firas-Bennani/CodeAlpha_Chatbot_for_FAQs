@@ -174,7 +174,7 @@ novashop-support/
 
 ## 👤 Author
 
-**Firas Bennani** — Software engineer working in medical imaging (radiology) and banking sectors.
+**Firas Bennani** — AI engineering student.
 
 - 🎓 CodeAlpha Machine Learning Internship — Task 2
 - 💼 Stack: C#, .NET, Blazor, SQL Server, DevExpress
