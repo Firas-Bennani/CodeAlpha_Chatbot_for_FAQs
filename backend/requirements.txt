@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+nltk
+scikit-learn
+sentence-transformers
+numpy
+pandas
+huggingface_hub
+datasets
+requests
+python-multipart
+pytest

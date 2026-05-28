@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FDFBF7" />
+  <title>NovaShop Support — Real answers. Right now.</title>
+  <meta name="description" content="Chat with Nova, NovaShop's AI shopping assistant. Real answers about orders, returns, payments, and more." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="/static/assets/bot-avatar.svg" />
+</head>
+<body>
+  <main class="shell">
+
+    <!-- ===================== Brand panel ===================== -->
+    <aside class="brand-panel" aria-label="NovaShop brand">
+      <div class="brand-wordmark">NovaShop</div>
+
+      <div class="brand-hero">
+        <h1 class="brand-heading" data-anim="1">
+          Hi, I'm Nova.
+          <span class="sparkle" aria-hidden="true">
+            <svg viewBox="0 0 12 12" width="22" height="22">
+              <path d="M6 0 L7.1 4.9 L12 6 L7.1 7.1 L6 12 L4.9 7.1 L0 6 L4.9 4.9 Z" fill="#E85D2F" />
+            </svg>
+          </span>
+        </h1>
+        <p class="brand-subtitle" data-anim="2">
+          Your shopping assistant — here to help with orders, returns, and everything in between.
+        </p>
+      </div>
+
+      <section class="capability-card" data-anim="3" aria-label="What Nova can help with">
+        <div class="capability-card__label">What I can help with</div>
+        <div class="capability-chips">
+          <span class="cap-chip"><i data-lucide="package"></i>Orders</span>
+          <span class="cap-chip"><i data-lucide="truck"></i>Shipping</span>
+          <span class="cap-chip"><i data-lucide="refresh-cw"></i>Returns</span>
+          <span class="cap-chip"><i data-lucide="credit-card"></i>Payments</span>
+        </div>
+      </section>
+
+      <div class="brand-footer" data-anim="4">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Powered by NLP • Avg response 200ms</span>
+      </div>
+    </aside>
+
+    <!-- ===================== Chat surface ===================== -->
+    <section class="chat-surface" aria-label="Chat with Nova">
+      <header class="chat-header">
+        <div class="chat-header__identity">
+          <span class="chat-avatar">
+            <img src="/static/assets/bot-avatar.svg" alt="" />
+            <span class="presence-dot" aria-hidden="true"></span>
+          </span>
+          <div>
+            <div class="chat-header__name">Nova</div>
+            <div class="chat-header__status">Typically replies instantly</div>
+          </div>
+        </div>
+        <button id="clearChat" class="link-button" type="button">Clear chat</button>
+      </header>
+
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+
+      <div class="quick-replies-bar" id="quickReplies" aria-label="Suggested questions"></div>
+
+      <form id="composer" class="composer" autocomplete="off">
+        <label for="input" class="sr-only">Message Nova</label>
+        <textarea
+          id="input"
+          name="message"
+          rows="1"
+          placeholder="Ask about your order…"
+          aria-label="Message Nova"
+        ></textarea>
+        <button id="sendBtn" type="submit" class="send-btn" aria-label="Send message" disabled>
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
